@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+lab/traces/
+lab/evals/my_labels.csv
+.venv/

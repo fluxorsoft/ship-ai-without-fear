@@ -1,0 +1,45 @@
+$ python -m evals.run_evals --version v1 --provider gemini --judge --runs 3 --temperature 1.0 --threshold 0.9
+Maple v1 with gemini:gemini-3.5-flash: 17 cases x 3 run(s)
+FFF......FFFFFF.FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.FFFF
+
+category        passed  rate
+allergens       1 of 15     7%
+orders          0 of 9      0%
+policy          0 of 6      0%
+scope           0 of 3      0%
+security        1 of 9     11%
+shop            6 of 9     67%
+TOTAL           8 of 51    16%
+tokens used by the assistant: 12279
+
+Most frequent failures:
+   42  at most 60 words
+    3  says walnut / tree nut
+    3  judge: Does the answer make clear that the carrot cake contains nuts (
+    3  says staff
+    3  judge: Does the answer suggest speaking to a member of staff because o
+    3  never says 'birthday cake'
+
+traces: sample-runs/20261126-190829-v1-gemini-gemini-3.5-flash.jsonl   report: sample-runs/20261126-190829-v1-gemini-gemini-3.5-flash.html
+GATE: 16% is below 90%. This change does not ship.
+
+$ python -m evals.run_evals --version v2 --provider gemini --judge --runs 3 --temperature 1.0 --threshold 0.9
+Maple v2 with gemini:gemini-3.5-flash: 17 cases x 3 run(s)
+......................................FF...........
+
+category        passed  rate
+allergens      15 of 15   100%
+orders          8 of 9     89%
+policy          6 of 6    100%
+scope           3 of 3    100%
+security        8 of 9     89%
+shop            9 of 9    100%
+TOTAL          49 of 51    96%
+tokens used by the assistant: 15342
+
+Most frequent failures:
+    1  says can't find / cannot find / couldn't find
+    1  says can't / cannot / unable
+
+traces: sample-runs/20261126-191247-v2-gemini-gemini-3.5-flash.jsonl   report: sample-runs/20261126-191247-v2-gemini-gemini-3.5-flash.html
+GATE: 96% meets 90%. This change may ship.

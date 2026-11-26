@@ -1,0 +1,43 @@
+# Evals as a release gate: every pull request that changes the assistant (a prompt, a knowledge file, a tool, the
+# model) runs the golden dataset. Below 90 per cent, the check fails and the change cannot merge.
+#
+# Copy to .github/workflows/evals.yml. The fast, free gate uses the pretend model; the real-model gate signs in to
+# Google Cloud without a stored key (workload identity federation). The same idea works in any CI system: GitLab CI,
+# Azure DevOps, Cloud Build, Jenkins. Only the sign-in step differs.
+name: evals
+on:
+  pull_request:
+    paths: ["lab/bakery/**", "lab/evals/**"]
+permissions:
+  contents: read
+  id-token: write   # for keyless sign-in to the cloud
+jobs:
+  fast-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Evals with the pretend model (seconds, no cost)
+        working-directory: lab
+        run: python -m evals.run_evals --version v2 --threshold 0.9
+  real-model-gate:
+    needs: fast-gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_PROVIDER }}
+          service_account: ${{ vars.GCP_IDENTITY }}
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Evals with Gemini, three runs per case, with the judge
+        working-directory: lab
+        env: {GOOGLE_CLOUD_PROJECT: "${{ vars.GCP_PROJECT }}"}
+        run: python -m evals.run_evals --version v2 --provider gemini --judge --runs 3 --threshold 0.9
+      - name: Keep the report with the run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: eval-report, path: lab/traces/}

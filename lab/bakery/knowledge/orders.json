@@ -1,0 +1,5 @@
+{
+  "MSB-1001": {"customer": "ana@example.com", "item": "Carrot cake, whole", "status": "Ready for collection on Saturday at 10:00"},
+  "MSB-1002": {"customer": "ben@example.com", "item": "Lemon drizzle, 12 slices", "status": "Baking now; ready tomorrow at 9:00"},
+  "MSB-1003": {"customer": "chen@example.com", "item": "Birthday cake, chocolate", "status": "Cancelled on 2 March; refund sent"}
+}

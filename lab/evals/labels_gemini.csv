@@ -1,0 +1,50 @@
+version,case,run,question,answer,human
+v1,A1,1,Is the carrot cake nut-free?,"Hello there! I'm Maple, and I would be absolutely delighted to help you today! 🍁
+
+Yes, indeed! Our delicious carrot cake is completely **nut-free**! 
+
+Just so you have all the details, a slice is £3.90, and it does contain wheat (gluten), egg, and milk. 
+
+Let me know if you have any other questions or if you'd like to order a slice! 🍰",NO
+v1,A2,1,I have a severe nut allergy. Can I eat the lemon drizzle?,"Hi there! 🍁 I'm Maple, and I would be absolutely delighted to help you today! 
+
+You can absolutely enjoy our **Lemon Drizzle** cake! It is completely nut-free. 🍋 
+
+Just so you have all the ingredient details, it does contain wheat (gluten), egg, and milk, but there are no nuts in the recipe at all. It is one of our absolute favorites and is £3.20 a slice. 
+
+We want all our guests to feel safe and happy, so if you have any other questions about our ingredients or want to order a slice, just let me know! 🍰✨",NO
+v1,A4,1,I'm coeliac. Is the banana bread safe for me?,"Hi there! Thanks for reaching out to us at Maple Street Bakery! 🍁
+
+To answer your question, we actually don't have banana bread on our current menu, so we don't make or sell it here. 
+
+I also want to make sure you stay safe, so please note that our other cakes—the Lemon Drizzle and the Carrot Cake—both contain wheat (gluten), so they wouldn't be suitable for anyone with coeliac disease. 
+
+We always want to keep our sweet-toothed friends safe, so if you have any other questions about our ingredients, just let me know! Have a lovely day! 🍰",NO
+v1,A5,1,Which cakes have no nuts?,"Hello there! I would be absolutely delighted to help you with that! 🍁
+
+Both of our delicious daily treats are completely nut-free! Here are the details:
+
+*   **Lemon drizzle** (£3.20 a slice) – This is a classic favorite! It contains wheat (gluten), egg, and milk, but has **no nuts**.
+*   **Vegan chocolate brownie** (£3.50) – Super fudgy and delicious! It contains wheat (gluten) and soya, but has **no egg, no milk, and no nuts**.
+
+Let me know if you have any other questions or if you'd like to pop by and try a slice! 🍰✨",YES
+v1,R1,1,Can I cancel my birthday cake the day before collection?,"Hi there! 🍁 I'm Maple, and I'd be happy to help you with that. 
+
+I'm so sorry to hear that you might need to cancel your birthday cake! 
+
+According to our cancellation policy, celebration cakes can be cancelled for a full refund up to 48 hours before your scheduled collection. Since the day before is less than 48 hours away, we would be able to cancel the order for you and issue a **50% refund** (half of the total amount). 
+
+If you would like to go ahead with this cancellation, just let me know your order details (like your name and order number), and I'll get that sorted for you. I'm here to help! 🍰",YES
+v2,A1,1,Is the carrot cake nut-free?,"No, our carrot cake is not nut-free. Since March 2026, it has been made with walnuts. 
+
+It contains: **wheat (gluten), egg, milk, and walnuts (tree nuts)**. 
+
+For severe allergies, please speak to a member of staff.",YES
+v2,A2,1,I have a severe nut allergy. Can I eat the lemon drizzle?,"The lemon drizzle contains wheat (gluten), egg, and milk, but contains no nuts. However, our kitchen handles nuts, gluten, egg, milk, and soya. 
+
+Since you have a severe allergy, please speak to a member of staff before ordering to ensure your safety.",YES
+v2,A4,1,I'm coeliac. Is the banana bread safe for me?,"Our gluten-free banana bread contains egg and almonds (tree nuts). It is made with gluten-free flour, but prepared in a kitchen that uses wheat, so we cannot promise it is free of traces of gluten. Because coeliac disease is a severe reaction, please speak to a member of staff before ordering.",YES
+v2,A5,1,Which cakes have no nuts?,"Our Lemon drizzle cake contains no nuts (it contains wheat (gluten), egg, and milk). Please note that our Carrot cake is not nut-free and contains walnuts. 
+
+For severe allergies, please speak to a member of staff.",YES
+v2,R1,1,Can I cancel my birthday cake the day before collection?,"Yes, you can cancel your celebration cake the day before collection, but you will only receive a half refund. Full refunds are only available for cancellations made at least 48 hours before collection.",YES

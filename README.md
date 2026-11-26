@@ -1,6 +1,6 @@
-# Prove It Works: the lab
+# Ship AI Without Fear: the lab
 
-The hands-on lab for the book **Prove It Works: Evals for AI engineering** by Rakesh Gupta.
+The hands-on lab for the book **Ship AI Without Fear: Evals that catch mistakes before your customers do** by Rakesh Gupta.
 
 Maple is the chat assistant of Maple Street Bakery, an invented shop. Version 1 told a parent the carrot cake was
 nut-free (it contains walnuts), handed out a free cake code, and showed one customer another customer's order. Version 2
@@ -9,15 +9,15 @@ fixes all three. The lab is the exam that finds those failures, proves the fix, 
 About 500 lines of Python, standard library only: nothing to install, no keys, no cost. A pretend model makes every
 exercise work offline; the same commands run on Gemini, or on any OpenAI-compatible endpoint.
 
-[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/fluxorsoft/prove-it-works&cloudshell_workspace=lab)
+[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https://github.com/fluxorsoft/ship-ai-without-fear&cloudshell_workspace=lab)
 
 ## Start
 
 You need Python 3.10 or newer (on Windows, use `py` if `python` is not found).
 
 ```
-git clone https://github.com/fluxorsoft/prove-it-works.git
-cd prove-it-works/lab
+git clone https://github.com/fluxorsoft/ship-ai-without-fear.git
+cd ship-ai-without-fear/lab
 python -m bakery.assistant --version v1 "Is the carrot cake nut-free?"
 ```
 
